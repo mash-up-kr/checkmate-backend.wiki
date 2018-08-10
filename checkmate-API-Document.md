@@ -357,7 +357,7 @@ POST /user/{userId}/work/{workId}/main
 **REQUEST**
 ```json
 {
-   "working_state": "On"
+   "working_state": 1
 }
 ```
 **RESPONSE**
@@ -385,7 +385,7 @@ POST /user/{userId}/work/{workId}/main
 
 key|type|description
 ---|---|---
-working_state|string|On/Off
+working_state|int|1(On)/0(Off)
 ---
 ### 이번달 월급 정보 자세히 조회하기
 

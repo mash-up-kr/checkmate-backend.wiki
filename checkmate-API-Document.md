@@ -88,7 +88,9 @@ body 없음
       "recess": 1,
       "recess_state": 0,
       "pay_day": 25,
-      "tax": 3.3
+      "tax": 3.3,
+      "five_state": 0,
+      "working_day": "1010100"
    },
    {
       "id": "workId0002",
@@ -102,7 +104,9 @@ body 없음
       "recess": 2,
       "recess_state": 1,
       "pay_day": 15,
-      "tax": 8.5
+      "tax": 8.5,
+      "five_state": 1,
+      "working_day": "1111100"
    }
 ]
 ```
@@ -123,6 +127,8 @@ recess|int|휴게시간(시간단위)
 recess_state|int|휴게시간 유무급 여부(무급-0/유급-1)
 pay_day|int|급여일(일단위)
 tax|double|세금 적용 비율(8.5/3.3)
+five_state|int|상시근로자 5인 이상 사업장 여부(미만-0/이상-1)
+working_day|string|근무일(휴일-0/근무일-1)
 ---
 ### 단일 근무지 추가하기
 
@@ -142,7 +148,9 @@ POST /user/{userId}/work
    "recess": 1,
    "recess_state": 0,
    "pay_day": 25,
-   "tax": 3.3
+   "tax": 3.3,
+   "five_state": 0,
+   "working_day": "1010100"
 }
 ```
 **RESPONSE**
@@ -180,6 +188,8 @@ recess|int|휴게시간(시간단위)
 recess_state|int|휴게시간 유무급 여부(무급-0/유급-1)
 pay_day|int|급여일(일단위)
 tax|double|세금 적용 비율(8.5/3.3)
+five_state|int|상시근로자 5인 이상 사업장 여부(미만-0/이상-1)
+working_day|string|근무일(휴일-0/근무일-1)
 ---
 ### 단일 근무지 조회하기
 
@@ -205,7 +215,9 @@ body 없음
    "recess": 1,
    "recess_state": 0,
    "pay_day": 25,
-   "tax": 3.3
+   "tax": 3.3,
+   "five_state": 0,
+   "working_day": "1010100"
 }
 ```
 
@@ -225,6 +237,8 @@ recess|int|휴게시간(시간단위)
 recess_state|int|휴게시간 유무급 여부(무급-0/유급-1)
 pay_day|int|급여일(일단위)
 tax|double|세금 적용 비율(8.5/3.3)
+five_state|int|상시근로자 5인 이상 사업장 여부(미만-0/이상-1)
+working_day|string|근무일(휴일-0/근무일-1)
 ---
 ### 단일 근무지 수정하기
 
@@ -244,7 +258,9 @@ PUT /user/{userId}/work/{workId}
    "recess": 1,
    "recess_state": 0,
    "pay_day": 25,
-   "tax": 3.3
+   "tax": 3.3,
+   "five_state": 0,
+   "working_day": "1010100"
 }
 ```
 **RESPONSE**
@@ -282,6 +298,8 @@ recess|int|휴게시간(시간단위)
 recess_state|int|휴게시간 유무급 여부(무급-0/유급-1)
 pay_day|int|급여일(일단위)
 tax|double|세금 적용 비율(8.5/3.3)
+five_state|int|상시근로자 5인 이상 사업장 여부(미만-0/이상-1)
+working_day|string|근무일(휴일-0/근무일-1)
 ---
 ### 단일 근무지 삭제하기
 

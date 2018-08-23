@@ -31,6 +31,8 @@ recess|INT(2)|휴게시간| | |ㅇ
 recess_state|TINYINT(1)|휴게시간 유무급 여부| | |ㅇ
 pay_day|INT(2)|급여일| | |ㅇ
 tax|DOUBLE|세금 적용 비율| | |ㅇ
+five_state|TINYINT(1)|상시근로자 5인 이상 사업장 여부| | |ㅇ
+working_day|VARCHAR(255)|근무일| | |ㅇ
 
 ### timestamps
 column|datatype|description|PK|FK|NN
@@ -51,3 +53,4 @@ daily_wage|INT(6)|당일 번 돈| | |ㅇ
 night_allowance|INT(6)|당일 야간근로수당| | |ㅇ
 holiday_allowance|INT(6)|당일 휴일근로수당| | |ㅇ
 overtime_pay|INT(6)|당일 연장근로수당| | |ㅇ
+weekly_holiday_allowance|INT(6)|주휴수당| | |ㅇ

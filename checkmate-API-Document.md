@@ -2,7 +2,7 @@
 
 ## HOST
 
-[http://13.209.76.45:3000/](http://13.209.76.45:3000/)
+[http://checkmate.noverish.me:3000/](http://checkmate.noverish.me:3000/)
 
 ## API
 

@@ -503,7 +503,8 @@ body 없음
            ],
    "night_allowance": 30000,
    "holiday_allowance": 0,
-   "overtime_pay": 0
+   "overtime_pay": 0,
+   "weekly_holiday_allowance": 50000,
 }
 ```
 
@@ -519,4 +520,5 @@ timestamp|string|당일 근무 시간 기록(YYYY-MM-DD HH:MM:SS)
 night_allowance|int|당일 야간근로수당
 holiday_allowance|int|당일 휴일근로수당
 overtime_pay|int|당일 연장근로수당
+weekly_holiday_allowance|int|주휴수당
 ---

@@ -454,11 +454,11 @@ body 없음
 ```json
 [
    {
-      "working_day": 1,
+      "date": "2018-08-22",
       "daily_wage": 72000
    },
    {
-      "working_day": 2,
+      "date": "2018-08-24",
       "daily_wage": 75040
    }
 ]
@@ -468,7 +468,7 @@ body 없음
 
 key|type|description
 ---|---|---
-working_day|int|근무한 일자
+date|int|근무한 일자
 daily_wage|int|그날 번 돈
 ---
 ### 달력에서 일자별 조회하기

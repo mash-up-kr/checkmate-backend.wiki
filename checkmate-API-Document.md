@@ -489,16 +489,16 @@ body 없음
    "working_hour": 5,
    "time": [
               {
-                 "timestamp": "2018-08-04 11:00:00"
+                 "timestamp": "18-08-04 11:00:00"
               },
               {
-                 "timestamp": "2018-08-04 13:00:00"
+                 "timestamp": "18-08-04 13:00:00"
               },
               {
-                 "timestamp": "2018-08-04 14:00:00"
+                 "timestamp": "18-08-04 14:00:00"
               },
               {
-                 "timestamp": "2018-08-04 17:00:00"
+                 "timestamp": "18-08-04 17:00:00"
               }
            ],
    "night_allowance": 30000,
@@ -516,7 +516,7 @@ daily_wage|int|당일 번 돈
 hourly_wage|int|시급
 working_hour|int|당일 일한 시간
 time|array|당일 근무 시간 기록 정보
-timestamp|string|당일 근무 시간 기록(YYYY-MM-DD HH:MM:SS)
+timestamp|string|당일 근무 시간 기록(YY-MM-DD HH:MM:SS)
 night_allowance|int|당일 야간근로수당
 holiday_allowance|int|당일 휴일근로수당
 overtime_pay|int|당일 연장근로수당

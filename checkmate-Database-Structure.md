@@ -14,6 +14,7 @@ column|datatype|description|PK|FK|NN
 id|VARCHAR(255)|사용자의 카카오톡 고유 id|ㅇ| |ㅇ
 nickname|VARCHAR(255)|사용자의 카카오톡 닉네임| | |ㅇ
 email|VARCHAR(255)|사용자의 카카오톡 계정 이메일| | |
+thumbnail_image|VARCHAR(255)|사용자의 카카오톡 프로필 이미지 썸네일 url| | |
 timestamp|TIMESTAMP|회원가입된 시간| | |ㅇ
 
 ### works

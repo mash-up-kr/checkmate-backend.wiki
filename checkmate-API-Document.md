@@ -31,7 +31,8 @@ POST /auth/login
 {
    "id": "889870181",
    "nickname": "홍길동",
-   "email": "qwerty@gmail.com"
+   "email": "qwerty@gmail.com",
+   "thumbnail_image": "thumbnail_image_url@kakako.com"
 }
 ```
 **RESPONSE**
@@ -62,6 +63,7 @@ key|type|description
 id|string|사용자의 카카오톡 고유 id
 nickname|string|사용자의 카카오톡 닉네임
 email|string|사용자의 카카오톡 계정 이메일
+thumbnail_image|string|사용자의 카카오톡 프로필 이미지 썸네일 url
 ---
 ### 전체 근무지 조회하기
 

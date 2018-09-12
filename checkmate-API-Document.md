@@ -356,7 +356,9 @@ body 없음
 {
    "base_day": 31,
    "total_day": 25,
-   "total_money": 691200
+   "total_money": 691200,
+   "total_hour": 72,
+   "hourly_wage": 8000
 }
 ```
 
@@ -367,6 +369,8 @@ key|type|description
 base_day|int|이전달 월급일과 이번달 월급일의 차이
 total_day|int|이전 월급일 다음날부터 현재까지 일수
 total_money|int|현재까지 이번달 번 돈
+total_hour|int|이번달 일한 시간
+hourly_wage|int|시급
 ---
 ### 근무 시간 기록하기
 

@@ -55,3 +55,4 @@ night_allowance|INT(6)|당일 야간근로수당| | |ㅇ
 holiday_allowance|INT(6)|당일 휴일근로수당| | |ㅇ
 overtime_pay|INT(6)|당일 연장근로수당| | |ㅇ
 weekly_holiday_allowance|INT(6)|주휴수당| | |ㅇ
+evidence_photo|VARCHAR(255)|근무 기록 증거 사진 url| | |ㅇ
